@@ -1,6 +1,6 @@
 
 "use client"
-import {NAV_ITMES} from "@/lib/constants";
+import {NAV_ITEMS} from "@/lib/constants";
 import React from 'react'
 import Link from "next/link";
 import {usePathname} from "next/navigation";
@@ -14,7 +14,7 @@ const NavItems = () => {
     }
     return (
         <ul className={"flex flex-col sm:flex-row p-2 gap-3 sm:gap-10 font-medium"}>
-            {NAV_ITMES.map(({href,label }, i) => (
+            {NAV_ITEMS.map(({href,label }, i) => (
                 <li key={href}>
                     <Link href={href} className={`hover:text-yellow-500 transition-colors ${
                         isActive(href)? 'text-green-100':''
